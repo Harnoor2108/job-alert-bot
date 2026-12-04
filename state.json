@@ -16,6 +16,10 @@
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-04"
     },
+    "/job/310320-Front-Street-West-Corporate-Toronto-Ontario/Engineer-I_R_1524761": {
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04"
+    },
     "/job/310320-Front-Street-West-Corporate-Toronto-Ontario/Software-Engineer-II_R_1519664": {
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-07"
@@ -1824,9 +1828,17 @@
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-04"
     },
+    "/job/Waterloo-Ontario/Full-Stack-Engineer_JR26100622": {
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04"
+    },
     "/job/Waterloo-Ontario/Full-Stack-Software-Engineer_JR26091833-1": {
       "first_seen": "2026-11-06",
       "last_seen": "2026-11-07"
+    },
+    "/job/Waterloo-Ontario/IT-Business-Analyst_JR26101501": {
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04"
     },
     "/job/Waterloo-Ontario/IT-Scrum-Master_JR26080513-2": {
       "first_seen": "2026-11-04",
@@ -2123,6 +2135,10 @@
     "/job/Toronto/Software-Developer-III_JR105903-1": {
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-04"
+    },
+    "/job/Toronto/Software-Developer-III_JR106129-1": {
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04"
     },
     "/job/Toronto/Specialist--Data-Governance-and-Strategy_JR106092": {
       "first_seen": "2026-11-22",
