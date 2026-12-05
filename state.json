@@ -1748,6 +1748,10 @@
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-08"
     },
+    "/job/Toronto-Ontario/Analyste-d-affaires---Oprations-de-l-Assurance-collective_JR26090248-1": {
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05"
+    },
     "/job/Toronto-Ontario/Associate-Technical-Specialist_JR26091428": {
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-04"
@@ -1792,6 +1796,10 @@
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-04"
     },
+    "/job/Toronto-Ontario/Payroll-Analyst_JR26101021": {
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05"
+    },
     "/job/Toronto-Ontario/Quality-Engineer_JR26110307-1": {
       "first_seen": "2026-11-20",
       "last_seen": "2026-11-22"
@@ -1827,6 +1835,14 @@
     "/job/Waterloo-Ontario/Associate-Software-Technical-Analyst_JR26041191-1": {
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-04"
+    },
+    "/job/Waterloo-Ontario/Business-Intelligence-Analyst_JR26111599": {
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05"
+    },
+    "/job/Waterloo-Ontario/Business-Intelligence-Analyst_JR26111600": {
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05"
     },
     "/job/Waterloo-Ontario/Full-Stack-Engineer_JR26100622": {
       "first_seen": "2026-12-04",
@@ -2026,6 +2042,10 @@
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-04"
     },
+    "/job/Toronto/Quality-Engineering--Specialist_REQ-2428": {
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05"
+    },
     "/job/Toronto/SOC-Analyst--Tier-III_REQ-2304-1": {
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-15"
@@ -2138,7 +2158,7 @@
     },
     "/job/Toronto/Software-Developer-III_JR106129-1": {
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "/job/Toronto/Specialist--Data-Governance-and-Strategy_JR106092": {
       "first_seen": "2026-11-22",
@@ -3785,7 +3805,7 @@
     },
     "/job/Toronto-ON-CAN/Data-Engineer_R260029144": {
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "/job/Toronto-ON-CAN/Data-Science-Risk-Analyst--Winter-2027--Co-op-Internship----4-Months_R260024735-1": {
       "first_seen": "2026-11-04",
@@ -3793,7 +3813,7 @@
     },
     "/job/Toronto-ON-CAN/Data-Scientist---AI-Enablement_R260020650-1": {
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     "/job/Toronto-ON-CAN/Data-Scientist_R260030675-1": {
       "first_seen": "2026-11-04",
