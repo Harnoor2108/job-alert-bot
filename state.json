@@ -2096,6 +2096,10 @@
     }
   },
   "moneris:Moneris": {
+    "/job/Montreal-Office/MuleSoft-Developer_JR106123": {
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
     "/job/Toronto-Office/Network-Engineer_JR106021-1": {
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-04"
@@ -2158,7 +2162,7 @@
     },
     "/job/Toronto/Software-Developer-III_JR106129-1": {
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-07"
     },
     "/job/Toronto/Specialist--Data-Governance-and-Strategy_JR106092": {
       "first_seen": "2026-11-22",
@@ -2393,6 +2397,10 @@
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-04"
     },
+    "/job/Toronto-ON/Analyst--AML-COE_2625155": {
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
     "/job/Toronto-ON/Analyst--Business-Analytics_2616871-1": {
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-04"
@@ -2408,6 +2416,10 @@
     "/job/Toronto-ON/Analyst--Client-Onboarding---Service_2620586": {
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-04"
+    },
+    "/job/Toronto-ON/Analyst--Client-Services--12-Months-Secondment-Fixed-Term-Contract-_2624871": {
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
     },
     "/job/Toronto-ON/Analyst--Client-Services_2616235": {
       "first_seen": "2026-11-04",
@@ -2941,9 +2953,21 @@
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-07"
     },
+    "/job/Toronto-ON/Machine-Learning-Engineer--Enterprise-MLOps_2624830": {
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
     "/job/Toronto-ON/Machine-Learning-Engineer-Co-op_2621721-1": {
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-04"
+    },
+    "/job/Toronto-ON/Machine-Learning-Engineer_2624850": {
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
+    },
+    "/job/Toronto-ON/Machine-Learning-Engineer_2624851-1": {
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07"
     },
     "/job/Toronto-ON/Mainframe-Application-Developer_2614156": {
       "first_seen": "2026-11-04",
