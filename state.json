@@ -2206,6 +2206,14 @@
     }
   },
   "kyndryl:KyndrylProfessionalCareers": {
+    "/job/Bangalore-Karnataka-India/Azure-DevOps-Engineer_R-68622-1": {
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13"
+    },
+    "/job/Bangalore-Karnataka-India/Azure-Platform-Engineer_R-70289": {
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13"
+    },
     "/job/Bangalore-Karnataka-India/Mainframe-Application-Developer_R-72254-1": {
       "first_seen": "2026-11-23",
       "last_seen": "2026-11-25"
@@ -2261,6 +2269,14 @@
     "/job/Chennai-Tamil-Nadu-India/MIS-ASSISTANT_R-71997": {
       "first_seen": "2026-11-18",
       "last_seen": "2026-11-18"
+    },
+    "/job/Greater-Noida-Uttar-Pradesh-India/Azure-Platform-Engineer_R-70306": {
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13"
+    },
+    "/job/Greater-Noida-Uttar-Pradesh-India/Platform-Engineer---VMWARE-VCF-9x-with-Automation_R-71513-1": {
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13"
     },
     "/job/Greater-Noida-Uttar-Pradesh-India/Vue-Js-Frontend-Developer_R-72429-1": {
       "first_seen": "2026-11-21",
