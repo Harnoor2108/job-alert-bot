@@ -1542,6 +1542,10 @@
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-04"
     },
+    "/job/Laval-Quebec-CAN/IT-Technical-Advisor---IT-BAR_R157309": {
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
     "/job/Laval-Quebec-CAN/IT-User-Support-II_R156154": {
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-04"
@@ -1649,6 +1653,10 @@
     "/job/Ottawa-Ontario-CAN/Conseiller-bilingue-Ventes---Service--la-clientle---Ottawa_R156207": {
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-04"
+    },
+    "/job/Ottawa-Ontario-CAN/IT-Technical-Advisor-II---IT-BAR_R157308": {
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
     },
     "/job/Ottawa-Ontario-CAN/Underwriter-I-or-II--Surety_R154575": {
       "first_seen": "2026-11-04",
@@ -1994,6 +2002,10 @@
       "first_seen": "2026-11-16",
       "last_seen": "2026-11-29"
     },
+    "/job/North-York-Ontario/Support-Engineer--Cloud_JR00130979": {
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
     "/job/North-York-Ontario/Technical-Business-Systems-Consultant--Operations_JR00128029": {
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-04"
@@ -2016,7 +2028,7 @@
     },
     "/job/Toronto-Ontario/Data-Engineer_JR00131039": {
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     "/job/Toronto-Ontario/Security-Platform-Developer--Security-Automation--Python--Splunk-SOAR-_JR00126438": {
       "first_seen": "2026-11-04",
@@ -3707,6 +3719,10 @@
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-04"
     },
+    "/job/Toronto-ON-CAN/AWS-Developer_R260034623": {
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
+    },
     "/job/Toronto-ON-CAN/Accounting-Analyst--CPA-Trainee--New-or-Recent-Graduate-Opportunity--_R260027626-1": {
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-04"
@@ -3969,7 +3985,7 @@
     },
     "/job/Toronto-ON-CAN/DDI-Network-Engineer_R260026568": {
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     "/job/Toronto-ON-CAN/Data-AI-Engineer-Analyst_R260033756": {
       "first_seen": "2026-12-13",
@@ -3989,7 +4005,7 @@
     },
     "/job/Toronto-ON-CAN/Data-Engineer_R260033941-1": {
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     "/job/Toronto-ON-CAN/Data-Science-Risk-Analyst--Winter-2027--Co-op-Internship----4-Months_R260024735-1": {
       "first_seen": "2026-11-04",
@@ -4009,7 +4025,7 @@
     },
     "/job/Toronto-ON-CAN/Developer---Data--AI--Platform---Support_R260024870": {
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     "/job/Toronto-ON-CAN/Developer---Data--AI--Platform---Support_R260031252": {
       "first_seen": "2026-11-21",
@@ -4066,6 +4082,10 @@
     "/job/Toronto-ON-CAN/Innovation-and-Integration-Analyst_R260029304": {
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-04"
+    },
+    "/job/Toronto-ON-CAN/Institutional-Solutions-Operations-Analyst--PRT---Pension--Risk--Transfer-_R260034407": {
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18"
     },
     "/job/Toronto-ON-CAN/Intermediate-AWS-Developer--Wealth-Management-Technologies_R260027557": {
       "first_seen": "2026-11-04",
@@ -4309,7 +4329,7 @@
     },
     "/job/Toronto-ON-CAN/Senior-Technical-Specialist_R260029809": {
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-18"
     },
     "/job/Toronto-ON-CAN/ServiceNow-Developer_R260024416": {
       "first_seen": "2026-11-04",
