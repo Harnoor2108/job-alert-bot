@@ -682,7 +682,7 @@
     },
     "/job/Toronto-Ontario/Host-Software-Engineer-II_R_1526223": {
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "/job/Toronto-Ontario/IGA-Development-Engineer_R_1506232": {
       "first_seen": "2026-11-04",
@@ -1226,7 +1226,7 @@
     },
     "/job/Toronto-Ontario/Software-Engineer-III_R_1523954": {
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "/job/Toronto-Ontario/Software-Engineer-II_R_1475436": {
       "first_seen": "2026-11-04",
@@ -1326,11 +1326,11 @@
     },
     "/job/Toronto-Ontario/Software-Engineer-II_R_1526868": {
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "/job/Toronto-Ontario/Software-Engineer-II_R_1527648-1": {
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "/job/Toronto-Ontario/Software-Engineer-I_R_1498826-1": {
       "first_seen": "2026-11-04",
@@ -2024,7 +2024,7 @@
     },
     "/job/North-York-Ontario/Support-Engineer--Cloud_JR00130979": {
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "/job/North-York-Ontario/Technical-Business-Systems-Consultant--Operations_JR00128029": {
       "first_seen": "2026-11-04",
@@ -2048,7 +2048,7 @@
     },
     "/job/Toronto-Ontario/Data-Engineer_JR00131039": {
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "/job/Toronto-Ontario/Security-Platform-Developer--Security-Automation--Python--Splunk-SOAR-_JR00126438": {
       "first_seen": "2026-11-04",
@@ -2869,13 +2869,17 @@
       "first_seen": "2026-11-25",
       "last_seen": "2026-11-28"
     },
+    "/job/Toronto-ON/Consultant---Full-Stack-Developer_2626241-1": {
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
     "/job/Toronto-ON/Consultant--Application-Developer--Data-Engineer-_2618494": {
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-04"
     },
     "/job/Toronto-ON/Consultant--Application-Developer_2625148": {
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "/job/Toronto-ON/Consultant--Application-Development--SAP-_2615500-1": {
       "first_seen": "2026-11-04",
@@ -2912,6 +2916,10 @@
     "/job/Toronto-ON/Consultant--Back-End-Developer_2621776": {
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-04"
+    },
+    "/job/Toronto-ON/Consultant--Back-End-Developer_2624683": {
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
     },
     "/job/Toronto-ON/Consultant--Backend-Developer_2621345": {
       "first_seen": "2026-11-04",
@@ -2983,7 +2991,7 @@
     },
     "/job/Toronto-ON/Consultant--IT-Quality-Assurance_2625577": {
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "/job/Toronto-ON/Consultant--IT-Quality-Engineering_2616643": {
       "first_seen": "2026-11-04",
@@ -3117,6 +3125,18 @@
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-04"
     },
+    "/job/Toronto-ON/Java-Application-Developer_2625655": {
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    "/job/Toronto-ON/Java-Application-Developer_2625656": {
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
+    "/job/Toronto-ON/Java-Application-Developer_2625919": {
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
+    },
     "/job/Toronto-ON/Junior-Technical-Writer-co-op_2622456-1": {
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-07"
@@ -3179,11 +3199,11 @@
     },
     "/job/Toronto-ON/Senior-Application-Consultant--Azure-Developer_2624434": {
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "/job/Toronto-ON/Senior-Production-Application-Support-Analyst_2621365": {
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "/job/Toronto-ON/Service-Designer-Technical-Consultant--Mobility-Platform-_2612836-1": {
       "first_seen": "2026-11-04",
@@ -3454,6 +3474,10 @@
     "/job/MONTREAL-QC-CAN/Analyst--Associate--Investment-Banking---Montreal_R260010184": {
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-04"
+    },
+    "/job/MONTREAL-QC-CAN/Analyst-Intercompany_R260033552-1": {
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19"
     },
     "/job/MONTREAL-QC-CAN/Associate--Asset-Based-Lending_R260024617": {
       "first_seen": "2026-11-04",
@@ -3741,7 +3765,7 @@
     },
     "/job/Toronto-ON-CAN/AWS-Developer_R260034623": {
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "/job/Toronto-ON-CAN/Accounting-Analyst--CPA-Trainee--New-or-Recent-Graduate-Opportunity--_R260027626-1": {
       "first_seen": "2026-11-04",
@@ -4105,7 +4129,7 @@
     },
     "/job/Toronto-ON-CAN/Institutional-Solutions-Operations-Analyst--PRT---Pension--Risk--Transfer-_R260034407": {
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-19"
     },
     "/job/Toronto-ON-CAN/Intermediate-AWS-Developer--Wealth-Management-Technologies_R260027557": {
       "first_seen": "2026-11-04",
@@ -4357,7 +4381,7 @@
     },
     "/job/Toronto-ON-CAN/ServiceNow-Technology-Lifecycle-Analyst_R260030995": {
       "first_seen": "2026-11-12",
-      "last_seen": "2026-11-16"
+      "last_seen": "2026-12-19"
     },
     "/job/Toronto-ON-CAN/Software-Application-Developer---Loan-Servicing---AI-Enablement_R260021240": {
       "first_seen": "2026-11-04",
