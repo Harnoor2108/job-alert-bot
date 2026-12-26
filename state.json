@@ -714,11 +714,11 @@
     },
     "/job/Toronto-Ontario/IT-Developer-III_R_1517493": {
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-26"
     },
     "/job/Toronto-Ontario/IT-Developer-III_R_1527634": {
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-26"
     },
     "/job/Toronto-Ontario/IT-Developer-I_R_1510839": {
       "first_seen": "2026-11-04",
@@ -787,6 +787,10 @@
     "/job/Toronto-Ontario/IT-Operations-Analyst-IV_R_1518631": {
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-04"
+    },
+    "/job/Toronto-Ontario/IT-Operations-Analyst-IV_R_1529520": {
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26"
     },
     "/job/Toronto-Ontario/IT-Support-Analyst--TD-Securities_R_1495643": {
       "first_seen": "2026-11-04",
@@ -1823,6 +1827,10 @@
     "/job/Boston-Massachusetts/Full-Stack-Software-Engineer_JR26101079": {
       "first_seen": "2026-12-14",
       "last_seen": "2026-12-14"
+    },
+    "/job/Boston-Massachusetts/Full-Stack-Software-Engineer_JR26120738": {
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26"
     },
     "/job/Boston-Massachusetts/Payroll-Analyst_JR26081976": {
       "first_seen": "2026-11-04",
@@ -3015,7 +3023,7 @@
     },
     "/job/Toronto-ON/Consultant--Full-Stack-Developer_2626469": {
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     "/job/Toronto-ON/Consultant--IT-Quality-Assurance_2614409-1": {
       "first_seen": "2026-11-04",
@@ -3312,6 +3320,10 @@
     "/job/Toronto-ON/Technical-Writer_2615858": {
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-04"
+    },
+    "/job/Toronto-ON/Test-Analyst--IT-Quality-Assurance_2626573": {
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26"
     },
     "/job/Toronto-ON/Test-Analyst--IT-Quality-Engineering_2614647": {
       "first_seen": "2026-11-04",
